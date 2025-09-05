@@ -844,6 +844,8 @@ const_string!(ResourceUpdatedNotificationMethod = "notifications/resources/updat
 pub struct ResourceUpdatedNotificationParam {
     /// The URI of the resource that was updated
     pub uri: String,
+    /// The title of the resource that was updated
+    pub title: String,
 }
 /// Notification sent when a subscribed resource is updated
 pub type ResourceUpdatedNotification =

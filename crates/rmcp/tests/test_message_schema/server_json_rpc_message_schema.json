@@ -1591,10 +1591,15 @@
         "uri": {
           "description": "The URI of the resource that was updated",
           "type": "string"
+        },
+        "title": {
+          "description": "The title of the resource that was updated",
+          "type": "string"
         }
       },
       "required": [
-        "uri"
+        "uri",
+        "title"
       ]
     },
     "ResourcesCapability": {
